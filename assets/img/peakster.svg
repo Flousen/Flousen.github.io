@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>PEAKster App Icon</title>
+  <!-- Hintergrund: Petrol, eckig -->
+  <rect width="1024" height="1024" fill="#183A3F"/>
+  <!-- Linker Gipfel (Sage), liegt hinter dem Hauptgipfel -->
+  <polygon points="373.5,473 245,700 502,700" fill="#65B096"/>
+  <!-- Hauptgipfel (Cream) -->
+  <polygon points="561.5,354 393.5,700 729.5,700" fill="#FBF8F2"/>
+  <!-- Rechter Gipfel (Sage), liegt vor dem Hauptgipfel -->
+  <polygon points="700,522 601.5,700 798.5,700" fill="#65B096"/>
+</svg>
