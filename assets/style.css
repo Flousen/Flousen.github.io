@@ -130,9 +130,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   font-size: clamp(2.4rem, 6vw, 3.4rem);
   line-height: 1.1;
   letter-spacing: -0.025em;
-  margin: 0 0 0.7rem;
+  margin: 0 0 1.4rem;
 }
-.hero .eyebrow { margin-bottom: 1.4rem; }
 .cursor {
   display: inline-block;
   width: 0.36em;
@@ -238,7 +237,7 @@ button.btn { font: inherit; font-family: var(--mono); font-size: 0.85rem; line-h
   padding: 0.1rem 0.45rem;
   border-radius: 4px;
 }
-.pub-links, .card-links { display: flex; gap: 1rem; margin-top: 0.35rem !important; font-size: 0.88rem; font-family: var(--mono); }
+.pub-links, .card-links { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin-top: 0.35rem !important; font-size: 0.88rem; font-family: var(--mono); }
 .pub-links a::after, .card-links a::after { content: " ↗"; }
 .profile-links { margin: -0.4rem 0 0.4rem !important; }
 
@@ -251,6 +250,7 @@ button.btn { font: inherit; font-family: var(--mono); font-size: 0.85rem; line-h
   padding: 0.75rem 0;
 }
 .rows .muted { font-size: 0.95rem; }
+.pub-links .muted { font-size: inherit; margin-right: -0.4rem; }
 .rows .pub-links { margin: 0.35rem 0 0; }
 
 /* ---------- Cards ---------- */
@@ -320,16 +320,6 @@ button.btn { font: inherit; font-family: var(--mono); font-size: 0.85rem; line-h
 }
 .logo-panel img { display: block; width: 100%; max-width: 280px; height: auto; }
 .code .c { color: var(--faint); }
-
-/* ---------- Skills ---------- */
-.focus-tags { gap: 0.6rem; }
-.focus-tags li {
-  font-size: 0.9rem;
-  padding: 0.3rem 0.8rem;
-  color: var(--accent);
-  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  background: var(--accent-soft);
-}
 
 /* ---------- Footer ---------- */
 .footer { margin-top: 4rem; border-top: 1px solid var(--border); }
