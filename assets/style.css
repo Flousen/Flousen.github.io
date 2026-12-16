@@ -292,11 +292,13 @@ button.btn { font: inherit; font-family: var(--mono); font-size: 0.85rem; line-h
   gap: 1.2rem;
 }
 .grid .card { display: flex; flex-direction: column; }
-.grid .card .tags { margin-top: auto; }
+.grid .card .card-links { margin-top: auto !important; }
 .card-head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.7rem; }
 .card-head h3 { margin: 0; }
 .card .app-icon { flex: none; display: block; }
 .card .app-icon img { display: block; width: 44px; height: 44px; border-radius: 10px; }
+.blog-card { margin-top: 1.2rem; }
+.blog-card .posts li { padding: 0 0 0.9rem; }
 
 .tags { list-style: none; padding: 0; margin: 0 0 0.9rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .tags li {

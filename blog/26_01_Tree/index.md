@@ -3,7 +3,7 @@ layout: post
 title: My office Christmas tree has a touchscreen and speaks MQTT now
 date: 2026-12-14
 description: "My yearly office Christmas tree: 50 LEDs, two plywood boards, an ESP32 with a tiny touch screen, and MQTT."
-teaser: This year the office tree got a touch screen, a disco mode and MQTT.
+teaser: This year the office tree got a touch screen and a disco mode.
 image: tree-windowsill.webp
 keywords: [ESP32, ESP32-C6, WS2811, FastLED, MQTT, Mosquitto, Touch display, Christmas tree]
 ---

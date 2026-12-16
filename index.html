@@ -36,8 +36,7 @@ layout: null
       <a href="blog/">blog</a>
       <a href="#research">research</a>
       <a href="#projects">projects</a>
-      <a href="#teaching">teaching</a>
-      <a href="#cv">cv</a>
+      <a href="#cv">path</a>
       <button class="theme-toggle" type="button" title="Theme: auto" aria-label="Theme: auto (click to change)">
         <span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">auto</span>
       </button>
@@ -76,20 +75,6 @@ layout: null
       </ul>
     </div>
   </section>
-
-  <!-- ============ BLOG ============ -->
-  <section id="blog" class="section wrap">
-    <h2><span class="num">~/</span>blog</h2>
-    <!-- Newest post, filled in by Jekyll from the pages with "layout: post". -->
-    {%- assign posts = site.pages | where: "layout", "post" | sort: "date" | reverse %}
-    <ul class="rows posts">
-      {%- for post in posts limit: 1 %}
-      {% include post-item.html post=post %}
-      {%- endfor %}
-    </ul>
-    <p class="pub-links"><a href="blog/">All posts</a></p>
-  </section>
-
 
   <!-- ============ RESEARCH ============ -->
   <section id="research" class="section wrap">
@@ -174,14 +159,12 @@ layout: null
     <h3 class="group">./research/</h3>
     <article class="card featured">
       <div class="card-body">
-        <p class="eyebrow">Core of my doctoral thesis</p>
         <h3><a href="https://github.com/Flousen/PauLIB">PauLIB</a></h3>
         <p>
           A C++20 library for high-performance processing of large numbers of Pauli strings.
           It has a CUDA backend for GPUs, an MPI backend for distributed-memory clusters and Python bindings.
           Its HPC design is the subject of my first-author paper at SC26.
         </p>
-        <ul class="tags"><li>C++20</li><li>CUDA</li><li>MPI</li><li>SIMD</li><li>Python</li></ul>
         <p class="card-links"><a href="https://github.com/Flousen/PauLIB">Repository</a><a href="https://arxiv.org/abs/2605.25974">Paper</a></p>
       </div>
       <a class="logo-panel" href="https://github.com/Flousen/PauLIB" aria-label="PauLIB on GitHub">
@@ -191,14 +174,12 @@ layout: null
 
     <article class="card featured">
       <div class="card-body">
-        <p class="eyebrow">Benchmark dataset · EQTC26</p>
         <h3><a href="https://github.com/Flousen/prqcbench">PRQC Bench</a></h3>
         <p>
           931 peaked random quantum circuits (2–20 qubits, depth 2–50) in OpenQASM 3, used to evaluate
           the system-level fidelity of quantum computers. An ideal device returns the all-zero bitstring
           with high probability. The circuits were generated with tensor networks and JAX.
         </p>
-        <ul class="tags"><li>OpenQASM 3</li><li>JAX</li><li>Benchmarking</li></ul>
         <p class="card-links"><a href="https://github.com/Flousen/prqcbench">Repository</a><a href="https://arxiv.org/abs/2605.25983">Paper</a></p>
       </div>
       <a class="logo-panel" href="https://github.com/Flousen/prqcbench" aria-label="PRQC Bench on GitHub">
@@ -215,7 +196,6 @@ layout: null
         </div>
         <p>An iPhone app that turns hiking in the Alps into a map you uncover. Each summit you reach,
           verified by location or a geotagged photo, reveals part of your map and keeps its photo, date and notes.</p>
-        <ul class="tags"><li>iOS</li><li>Maps</li><li>Geolocation</li></ul>
         <p class="card-links"><a href="https://apps.apple.com/de/app/peakster-gipfelbuch/id6840169151">App Store</a><a href="https://peakster.app/">Website</a></p>
       </article>
 
@@ -223,7 +203,6 @@ layout: null
         <h3><a href="https://flousen.github.io/GridWatcher/">Grid Watcher</a></h3>
         <p>Learn quantum error correction by playing. Five short browser chapters take you from Hamming codes
           to decoding a surface code by hand and finding the threshold with Monte Carlo sweeps.</p>
-        <ul class="tags"><li>JavaScript</li><li>QEC</li><li>Education</li></ul>
         <p class="card-links"><a href="https://flousen.github.io/GridWatcher/">Play</a><a href="https://github.com/Flousen/GridWatcher">Source</a></p>
       </article>
 
@@ -231,15 +210,43 @@ layout: null
         <h3><a href="https://github.com/Flousen/PresentationTimer">SeminarTimer</a></h3>
         <p>A slim, always-on-top countdown bar across all monitors for talks and seminars.
           It fades from green to red in overtime and can be controlled remotely from a phone.</p>
-        <ul class="tags"><li>Python</li><li>Flask</li></ul>
         <p class="card-links"><a href="https://github.com/Flousen/PresentationTimer">Repository</a></p>
       </article>
     </div>
+
+    <!-- Newest post, filled in by Jekyll from the pages with "layout: post". -->
+    {%- assign posts = site.pages | where: "layout", "post" | sort: "date" | reverse %}
+    <article class="card blog-card">
+      <h3><a href="blog/">Blog</a></h3>
+      <p>Side projects, hardware tinkering and the occasional note on software.</p>
+      <ul class="rows posts">
+        {%- for post in posts limit: 1 %}
+        {% include post-item.html post=post %}
+        {%- endfor %}
+      </ul>
+      <p class="card-links"><a href="blog/">All posts</a></p>
+    </article>
   </section>
 
-  <!-- ============ TEACHING ============ -->
-  <section id="teaching" class="section wrap">
-    <h2><span class="num">~/</span>teaching</h2>
+  <!-- ============ CV ============ -->
+  <section id="cv" class="section wrap">
+    <h2><span class="num">~/</span>path</h2>
+
+    <h3>Stations</h3>
+    <ul class="rows">
+      <li>
+        <span class="when">2022 – now</span>
+        <div><strong>Research Associate</strong> · LMU Munich, MNM-Team<br>
+          <span class="muted">HPC for quantum computing, teaching, thesis supervision</span></div>
+      </li>
+      <li>
+        <span class="when">2020 – 2022</span>
+        <div><strong>Software Engineer</strong> · Exasol<br>
+          <span class="muted">Python and Go backend services for the SaaS offering of the Exasol analytics database on AWS</span></div>
+      </li>
+    </ul>
+
+    <h3 id="teaching">Teaching</h3>
     <ul class="rows">
       <li>
         <span class="when">2024 – 2026</span>
@@ -263,25 +270,6 @@ layout: null
         <span class="when">2023</span>
         <div><strong>Tutor</strong> for Introduction to Quantum Computing and for Parallel and High Performance Computing
           <p class="pub-links"><a href="https://www.nm.ifi.lmu.de/teaching/Vorlesungen/2023ss/QuantumComputing.html">Course page</a></p></div>
-      </li>
-    </ul>
-  </section>
-
-  <!-- ============ CV ============ -->
-  <section id="cv" class="section wrap">
-    <h2><span class="num">~/</span>cv</h2>
-
-    <h3>Experience</h3>
-    <ul class="rows">
-      <li>
-        <span class="when">2022 – now</span>
-        <div><strong>Research Associate</strong> · LMU Munich, MNM-Team<br>
-          <span class="muted">HPC for quantum computing, teaching, thesis supervision</span></div>
-      </li>
-      <li>
-        <span class="when">2020 – 2022</span>
-        <div><strong>Software Engineer</strong> · Exasol<br>
-          <span class="muted">Python and Go backend services for the SaaS offering of the Exasol analytics database on AWS</span></div>
       </li>
     </ul>
 

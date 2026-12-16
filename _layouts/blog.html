@@ -48,11 +48,10 @@
   <div class="wrap nav-inner">
     <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-user">florian@kroetz:</span><span class="prompt">~$</span></a>
     <nav aria-label="Sections">
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>blog</a>
       <a href="{{ '/#research' | relative_url }}">research</a>
       <a href="{{ '/#projects' | relative_url }}">projects</a>
-      <a href="{{ '/#teaching' | relative_url }}">teaching</a>
-      <a href="{{ '/#cv' | relative_url }}">cv</a>
-      <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>blog</a>
+      <a href="{{ '/#cv' | relative_url }}">path</a>
       <button class="theme-toggle" type="button" title="Theme: auto" aria-label="Theme: auto (click to change)">
         <span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">auto</span>
       </button>
