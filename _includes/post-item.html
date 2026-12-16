@@ -1,0 +1,5 @@
+<li>
+  <span class="when">{{ include.post.date | date: "%-d %b %Y" }}</span>
+  <div><a class="post-link" href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a><br>
+    <span class="muted">{{ include.post.teaser }}</span></div>
+</li>

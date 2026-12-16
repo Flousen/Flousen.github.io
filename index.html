@@ -1,3 +1,7 @@
+---
+# Front matter so Jekyll fills in the newest blog post. No layout: this page is complete as is.
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -11,212 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://flousen.github.io/">
   <link rel="canonical" href="https://flousen.github.io/">
-  <meta name="keywords" content="High Performance Computing, HPC, High-Performance Computing, Parallel Algorithms, Parallel Computing, Parallel Programming, Distributed Computing, Distributed-Memory Parallelism, Shared-Memory Parallelism, Cluster Computing, Supercomputing, GPU Computing, GPU Programming, GPGPU, NVIDIA GPUs, CUDA, HIP, ROCm, AMD GPUs, SYCL, oneAPI, Performance Portability, MPI, Message Passing Interface, OpenMP, OpenMP Offloading, SIMD, Vectorization, Multithreading, Multiprocessing, NUMA, numactl, Thread Pinning, Thread Affinity, Scalability Analysis, Strong Scaling, Performance Engineering, Performance Optimization, Cache Optimization, Performance Profiling, Profiling Tools, LIKWID, Hardware Performance Counters, Performance Analysis, perf, Valgrind, GDB, Debugging, Benchmarking, Job Scheduling, Load Balancing, Slurm, HPC Job Submission Scripts, Spack, Quantum Computing, Quantum Software, Quantum Circuit Simulation, Quantum Simulation, Classical Simulation of Quantum Circuits, State Vector Simulation, Density Matrix Simulation, Stabilizer Formalism, Matrix Product States, Tensor Networks, Pauli Arithmetic, Pauli Strings, Pauli Propagation, Clifford Simulation, Hamiltonian Simulation, Quantum Error Correction, Surface Codes, Benchmarking of Quantum Computers, Quantum Hardware Characterization, Peaked Random Circuits, OpenQASM, Qiskit, CUDA-Q, cuQuantum, PennyLane, Cirq, tket, HPC-Quantum Integration, Scientific Computing, Computational Science and Engineering, Numerical Methods, Numerical Linear Algebra, QR Decomposition, Matrix Decompositions, LU Decomposition, Cholesky Decomposition, Singular Value Decomposition, Eigenvalue Problems, Numerical Methods for Ordinary Differential Equations, Numerical Methods for Partial Differential Equations, Reduced Order Modeling, Proper Orthogonal Decomposition, Monte Carlo Simulation, Simulation, Software Engineering, Research Software Engineering, C++, C++20, C++17, Modern C++, C, Python, Python Bindings, pybind11, NumPy, Jupyter, quimb, Go, Golang, MATLAB, Swift, JAX, CMake, GCC, Clang, GoogleTest, Google Benchmark, Unit Testing, Environment Modules, GitHub, CI/CD, Continuous Integration, GitHub Actions, GitLab CI, Containers, Docker, Apptainer, Singularity, Linux, Unix, Command-Line Tools, Bash, Shell Scripting, Git, grep, sed, awk, curl, SSH, Make, Backend Development, Cloud Computing, AWS, SaaS, Flask, JavaScript, Claude Code, AI-Assisted Software Development, University Teaching, Quantum Computing Education, Course Design, Thesis Supervision, Mentoring, Scientific Writing, Conference Presentations, Technical Communication, Scientific Publishing">
-  <!-- Machine-readable profile (schema.org) for search engines and other tools; not shown on the page. -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Florian Krötz",
-    "url": "https://flousen.github.io/",
-    "jobTitle": "Doctoral Researcher in High Performance Computing for Quantum Computing",
-    "description": "Software engineer and doctoral researcher in high performance computing (HPC) for quantum computing at LMU Munich. Develops high-performance C++ and Python software with CUDA and MPI for Pauli arithmetic and quantum circuit simulation.",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Ludwig-Maximilians-Universität München (LMU Munich), MNM-Team",
-      "url": "https://www.mnm-team.org/"
-    },
-    "alumniOf": [
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "Ulm University"
-      }
-    ],
-    "hasOccupation": [
-      {
-        "@type": "Occupation",
-        "name": "Research Associate"
-      },
-      {
-        "@type": "Occupation",
-        "name": "Software Engineer"
-      }
-    ],
-    "knowsLanguage": [
-      "German",
-      "English"
-    ],
-    "knowsAbout": [
-      "High Performance Computing",
-      "HPC",
-      "High-Performance Computing",
-      "Parallel Algorithms",
-      "Parallel Computing",
-      "Parallel Programming",
-      "Distributed Computing",
-      "Distributed-Memory Parallelism",
-      "Shared-Memory Parallelism",
-      "Cluster Computing",
-      "Supercomputing",
-      "GPU Computing",
-      "GPU Programming",
-      "GPGPU",
-      "NVIDIA GPUs",
-      "CUDA",
-      "HIP",
-      "ROCm",
-      "AMD GPUs",
-      "SYCL",
-      "oneAPI",
-      "Performance Portability",
-      "MPI",
-      "Message Passing Interface",
-      "OpenMP",
-      "OpenMP Offloading",
-      "SIMD",
-      "Vectorization",
-      "Multithreading",
-      "Multiprocessing",
-      "NUMA",
-      "numactl",
-      "Thread Pinning",
-      "Thread Affinity",
-      "Scalability Analysis",
-      "Strong Scaling",
-      "Performance Engineering",
-      "Performance Optimization",
-      "Cache Optimization",
-      "Performance Profiling",
-      "Profiling Tools",
-      "LIKWID",
-      "Hardware Performance Counters",
-      "Performance Analysis",
-      "perf",
-      "Valgrind",
-      "GDB",
-      "Debugging",
-      "Benchmarking",
-      "Job Scheduling",
-      "Load Balancing",
-      "Slurm",
-      "HPC Job Submission Scripts",
-      "Spack",
-      "Quantum Computing",
-      "Quantum Software",
-      "Quantum Circuit Simulation",
-      "Quantum Simulation",
-      "Classical Simulation of Quantum Circuits",
-      "State Vector Simulation",
-      "Density Matrix Simulation",
-      "Stabilizer Formalism",
-      "Matrix Product States",
-      "Tensor Networks",
-      "Pauli Arithmetic",
-      "Pauli Strings",
-      "Pauli Propagation",
-      "Clifford Simulation",
-      "Hamiltonian Simulation",
-      "Quantum Error Correction",
-      "Surface Codes",
-      "Benchmarking of Quantum Computers",
-      "Quantum Hardware Characterization",
-      "Peaked Random Circuits",
-      "OpenQASM",
-      "Qiskit",
-      "CUDA-Q",
-      "cuQuantum",
-      "PennyLane",
-      "Cirq",
-      "tket",
-      "HPC-Quantum Integration",
-      "Scientific Computing",
-      "Computational Science and Engineering",
-      "Numerical Methods",
-      "Numerical Linear Algebra",
-      "QR Decomposition",
-      "Matrix Decompositions",
-      "LU Decomposition",
-      "Cholesky Decomposition",
-      "Singular Value Decomposition",
-      "Eigenvalue Problems",
-      "Numerical Methods for Ordinary Differential Equations",
-      "Numerical Methods for Partial Differential Equations",
-      "Reduced Order Modeling",
-      "Proper Orthogonal Decomposition",
-      "Monte Carlo Simulation",
-      "Simulation",
-      "Software Engineering",
-      "Research Software Engineering",
-      "C++",
-      "C++20",
-      "C++17",
-      "Modern C++",
-      "C",
-      "Python",
-      "Python Bindings",
-      "pybind11",
-      "NumPy",
-      "Jupyter",
-      "quimb",
-      "Go",
-      "Golang",
-      "MATLAB",
-      "Swift",
-      "JAX",
-      "CMake",
-      "GCC",
-      "Clang",
-      "GoogleTest",
-      "Google Benchmark",
-      "Unit Testing",
-      "Environment Modules",
-      "GitHub",
-      "CI/CD",
-      "Continuous Integration",
-      "GitHub Actions",
-      "GitLab CI",
-      "Containers",
-      "Docker",
-      "Apptainer",
-      "Singularity",
-      "Linux",
-      "Unix",
-      "Command-Line Tools",
-      "Bash",
-      "Shell Scripting",
-      "Git",
-      "grep",
-      "sed",
-      "awk",
-      "curl",
-      "SSH",
-      "Make",
-      "Backend Development",
-      "Cloud Computing",
-      "AWS",
-      "SaaS",
-      "Flask",
-      "JavaScript",
-      "Claude Code",
-      "AI-Assisted Software Development",
-      "University Teaching",
-      "Quantum Computing Education",
-      "Course Design",
-      "Thesis Supervision",
-      "Mentoring",
-      "Scientific Writing",
-      "Conference Presentations",
-      "Technical Communication",
-      "Scientific Publishing"
-    ],
-    "sameAs": [
-      "https://github.com/Flousen",
-      "https://www.linkedin.com/in/florian-kroetz/",
-      "https://scholar.google.com/citations?user=8yG7VvwAAAAJ",
-      "https://www.ifi.lmu.de/nm/de/mnm-team/kontaktseite/florian-kroetz-f86fa3ba.html",
-      "https://www.mnm-team.org/~kroetzf.html"
-    ]
-  }
   </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
@@ -234,6 +33,7 @@
   <div class="wrap nav-inner">
     <a class="brand" href="#top"><span class="brand-user">florian@kroetz:</span><span class="prompt">~$</span></a>
     <nav aria-label="Sections">
+      <a href="blog/">blog</a>
       <a href="#research">research</a>
       <a href="#projects">projects</a>
       <a href="#teaching">teaching</a>
@@ -276,6 +76,20 @@
       </ul>
     </div>
   </section>
+
+  <!-- ============ BLOG ============ -->
+  <section id="blog" class="section wrap">
+    <h2><span class="num">~/</span>blog</h2>
+    <!-- Newest post, filled in by Jekyll from the pages with "layout: post". -->
+    {%- assign posts = site.pages | where: "layout", "post" | sort: "date" | reverse %}
+    <ul class="rows posts">
+      {%- for post in posts limit: 1 %}
+      {% include post-item.html post=post %}
+      {%- endfor %}
+    </ul>
+    <p class="pub-links"><a href="blog/">All posts</a></p>
+  </section>
+
 
   <!-- ============ RESEARCH ============ -->
   <section id="research" class="section wrap">
@@ -485,7 +299,6 @@
       </li>
     </ul>
   </section>
-
 </main>
 
 <footer class="footer">
@@ -500,34 +313,8 @@
   </div>
 </footer>
 
+<script src="assets/theme.js"></script>
 <script>
-  // Theme toggle: cycles auto (system) -> light -> dark -> auto. The choice is kept in localStorage.
-  (function () {
-    var btn = document.querySelector('.theme-toggle');
-    var order = ['auto', 'light', 'dark'];
-    var icons = { auto: '◐', light: '○', dark: '●' };
-    function current() {
-      return document.documentElement.getAttribute('data-theme') || 'auto';
-    }
-    function render(mode) {
-      btn.querySelector('.theme-icon').textContent = icons[mode];
-      btn.querySelector('.theme-label').textContent = mode;
-      btn.title = 'Theme: ' + mode;
-      btn.setAttribute('aria-label', 'Theme: ' + mode + ' (click to change)');
-    }
-    btn.addEventListener('click', function () {
-      var next = order[(order.indexOf(current()) + 1) % order.length];
-      if (next === 'auto') document.documentElement.removeAttribute('data-theme');
-      else document.documentElement.setAttribute('data-theme', next);
-      try {
-        if (next === 'auto') localStorage.removeItem('theme');
-        else localStorage.setItem('theme', next);
-      } catch (e) {}
-      render(next);
-    });
-    render(current());
-  })();
-
   // LMU dropdown: opens on hover via CSS; this adds tap/click and Escape support.
   document.querySelectorAll('.dropdown').forEach(function (dd) {
     var btn = dd.querySelector('button');

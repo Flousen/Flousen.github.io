@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · {{ site.title }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="author" content="{{ site.author }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {%- if page.date %}
+  <meta property="og:type" content="article">
+  {%- if page.image %}
+  <meta property="og:image" content="{{ page.image | prepend: page.url | absolute_url }}">
+  {%- endif %}
+  <meta property="article:published_time" content="{{ page.date | date: '%Y-%m-%d' }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | jsonify }},
+    "datePublished": "{{ page.date | date: '%Y-%m-%d' }}",
+    {%- if page.image %}
+    "image": {{ page.image | prepend: page.url | absolute_url | jsonify }},
+    {%- endif %}
+    "url": {{ page.url | absolute_url | jsonify }},
+    "keywords": {{ page.keywords | jsonify }},
+    "author": { "@type": "Person", "name": {{ site.author | jsonify }}, "url": {{ "/" | absolute_url | jsonify }} }
+  }
+  </script>
+  {%- else %}
+  <meta property="og:type" content="website">
+  {%- endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script>
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-user">florian@kroetz:</span><span class="prompt">~$</span></a>
+    <nav aria-label="Sections">
+      <a href="{{ '/#research' | relative_url }}">research</a>
+      <a href="{{ '/#projects' | relative_url }}">projects</a>
+      <a href="{{ '/#teaching' | relative_url }}">teaching</a>
+      <a href="{{ '/#cv' | relative_url }}">cv</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>blog</a>
+      <button class="theme-toggle" type="button" title="Theme: auto" aria-label="Theme: auto (click to change)">
+        <span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">auto</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+{{ content }}
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© {{ site.time | date: '%Y' }} {{ site.author }}</p>
+    <p class="footer-links">
+      <a href="https://github.com/Flousen">GitHub</a>
+      <a href="https://www.linkedin.com/in/florian-kroetz/">LinkedIn</a>
+      <a href="https://www.ifi.lmu.de/nm/de/mnm-team/kontaktseite/florian-kroetz-f86fa3ba.html">LMU</a>
+      <a href="mailto:flo.kroetz@gmail.com">Email</a>
+    </p>
+  </div>
+</footer>
+
+<script src="{{ '/assets/theme.js' | relative_url }}"></script>
+</body>
+</html>

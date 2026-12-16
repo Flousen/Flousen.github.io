@@ -321,6 +321,86 @@ button.btn { font: inherit; font-family: var(--mono); font-size: 0.85rem; line-h
 .logo-panel img { display: block; width: 100%; max-width: 280px; height: auto; }
 .code .c { color: var(--faint); }
 
+/* ---------- Blog ---------- */
+.post-link { color: var(--text); font-weight: 600; }
+.posts .pub-links { margin-top: 0.2rem; }
+.posts .tags { margin: 0.5rem 0 0; }
+.rows .tags li { display: block; padding: 0.1rem 0.45rem; }
+
+.post { max-width: 760px; }
+.post-header { padding-top: 2.5rem; padding-bottom: 0.5rem; }
+.post-header h1 {
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.9rem;
+}
+.post-meta { font-family: var(--mono); font-size: 0.82rem; color: var(--faint); margin: 0 0 1.4rem; }
+.post-meta span + span::before { content: "·"; margin: 0 0.5rem; }
+
+.prose { font-size: 1.04rem; }
+.prose p, .prose ul, .prose ol { margin: 0 0 1.1rem; }
+.prose ul, .prose ol { padding-left: 1.3rem; }
+.prose li { margin-bottom: 0.35rem; }
+.prose h2 {
+  font-family: var(--mono);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 2.6rem 0 0.9rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border);
+}
+.prose h2::before { content: "## "; color: var(--accent); font-weight: 500; }
+.prose h3 { font-size: 1.02rem; margin: 1.8rem 0 0.6rem; }
+.prose .lead { margin-bottom: 1.6rem; }
+.prose a { border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+.prose a:hover { text-decoration: none; border-bottom-color: var(--accent); }
+.prose strong { font-weight: 600; }
+
+.prose code {
+  font-family: var(--mono);
+  font-size: 0.86em;
+  background: var(--accent-soft);
+  padding: 0.08rem 0.35rem;
+  border-radius: 4px;
+}
+.prose pre {
+  font-family: var(--mono);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.9rem 1.1rem;
+  margin: 0 0 1.3rem;
+  overflow-x: auto;
+}
+.prose pre code { background: none; padding: 0; font-size: inherit; }
+.prose pre .c { color: var(--faint); }
+
+.prose table { width: 100%; border-collapse: collapse; margin: 0 0 1.3rem; font-size: 0.92rem; }
+.prose th, .prose td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.prose th { font-family: var(--mono); font-size: 0.78rem; font-weight: 500; color: var(--faint); text-transform: uppercase; letter-spacing: 0.04em; }
+.prose td code { white-space: nowrap; }
+.table-wrap { overflow-x: auto; }
+
+/* Figures. In a .pair, each figure gets flex-grow = its aspect ratio (width / height),
+   so the images in a row end up the same height. */
+.prose figure { margin: 1.8rem 0; }
+.prose figure img, .prose figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.prose figcaption { margin-top: 0.5rem; font-size: 0.86rem; color: var(--muted); line-height: 1.45; }
+.pair { display: flex; gap: 1rem; margin: 1.8rem 0; align-items: flex-start; }
+.pair figure { flex: var(--ar) 1 0; min-width: 0; margin: 0; }
+
+.post-footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--border); font-family: var(--mono); font-size: 0.88rem; }
+
 /* ---------- Footer ---------- */
 .footer { margin-top: 4rem; border-top: 1px solid var(--border); }
 .footer-inner {
@@ -355,6 +435,15 @@ button.btn { font: inherit; font-family: var(--mono); font-size: 0.85rem; line-h
   .brand-user { display: none; }
   .pubs li, .rows li { grid-template-columns: 1fr; gap: 0.15rem; }
   .menu { left: auto; right: 0; }
+  .pair { flex-direction: column; align-items: center; }
+  .pair figure { flex: none; width: 100%; max-width: 380px; }
+  .post-header { padding-top: 1.75rem; }
+  /* Tables become stacked rows: topic, then direction and content below it. */
+  .prose table, .prose tbody, .prose tr, .prose td { display: block; }
+  .prose thead { display: none; }
+  .prose tr { padding: 0.6rem 0; border-bottom: 1px solid var(--border); }
+  .prose td { border: 0; padding: 0.1rem 0; }
+  .prose td:nth-child(2) { font-family: var(--mono); font-size: 0.78rem; color: var(--faint); }
 }
 
 @media (prefers-reduced-motion: reduce) {

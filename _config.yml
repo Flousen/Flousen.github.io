@@ -1,0 +1,16 @@
+# Jekyll config. GitHub Pages builds the site from this on every push.
+title: Florian Krötz
+author: Florian Krötz
+url: https://flousen.github.io
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

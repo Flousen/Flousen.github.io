@@ -1,0 +1,22 @@
+---
+layout: blog
+title: Blog
+description: "Blog by Florian Krötz: side projects, hardware tinkering and notes on software."
+---
+<main id="top">
+  <section class="hero wrap">
+    <p class="cmd"><span class="prompt">$</span> ls ~/blog</p>
+    <h1>Blog<span class="cursor" aria-hidden="true"></span></h1>
+    <p class="lead">Side projects, hardware tinkering and the occasional note on software.</p>
+  </section>
+
+  <section class="section wrap">
+    <!-- Every page with "layout: post" shows up here, newest first. -->
+    {%- assign posts = site.pages | where: "layout", "post" | sort: "date" | reverse %}
+    <ul class="rows posts">
+      {%- for post in posts %}
+      {% include post-item.html post=post %}
+      {%- endfor %}
+    </ul>
+  </section>
+</main>
